@@ -8,4 +8,6 @@ The server binds only to http://127.0.0.1:48271. Select Camera options, review t
 
 The app calibrates for 30 seconds and uses the 5th and 95th percentiles from up to 320 recent samples. A stale or invalid signal interrupts the attempt. The score is the mean absolute pressure deviation across samples. It is neither a health measure nor proof of voluntary control.
 
-Run node qa/test.cjs for mathematical checks. On a Mac run swift test.swift inside qa for a slider session. No live camera test has been performed for this entry. Before any publication verify current SDK privacy terms, signal stability, stop behavior and repeatability with informed user participation. Never share .env.local or personal traces.
+Run node qa/test.cjs for mathematical checks. On a Mac run swift test.swift inside qa for a slider session. One live camera stroke completed with 24.7% mean deviation and the largest gap at 1.2 seconds. Before any publication verify current SDK privacy terms, signal stability, stop behavior and repeatability with informed user participation. Never share .env.local or personal traces.
+
+In Chrome, optionally select Save the live drawing before starting a camera stroke. A completed stroke downloads a WebM containing the drawing, timing and score. It contains no webcam frames or microphone audio. The drawing reflects breathing movement. Only share it with permission.
