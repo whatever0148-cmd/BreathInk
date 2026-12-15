@@ -1,0 +1,1 @@
+{"name":"breath-ink","private":true,"version":"1.0.0","engines":{"node":">=20"},"scripts":{"start":"node server.cjs","test":"node qa/test.cjs"},"dependencies":{"@smartspectra/node-sdk":"3.5.0"}}
